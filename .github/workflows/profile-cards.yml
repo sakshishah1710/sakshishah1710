@@ -1,17 +1,17 @@
 name: Github-Profile-Summary-Card
 on:
   schedule:
-      - cron: "0 0 * * * "   # runs every day
-      workflow_dispatch:     # lats you run it manually
+    - cron: "0 0 * * *"   # runs every day
+  workflow_dispatch:       # lets you run it manually
 
- jobs:
+jobs:
   build:
-     runs-on: ubuntu-latest
-     name: generate-github-rofile-summary-cards
-     steps:
-       - uses: actions/checkout@4
-       - uses: vn7n24fzkq/github-profile-summary-cards@release
-         env:
+    runs-on: ubuntu-latest
+    name: generate-github-rofile-summary-cards
+    steps:
+      - uses: actions/checkout@4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
            GITHUB_TOKEN: $ {{ secrets.GITHUB_TOKEN }}
-         with:
+        with:
            USERNAME: ${{ github.reposistory_owner }}
