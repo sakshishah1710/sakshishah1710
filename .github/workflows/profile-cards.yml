@@ -1,6 +1,6 @@
 name: Github-Profile-Summary-Card
 on:
-   schedule:
+  schedule:
       - cron: "0 0 * * * "   # runs every day
       workflow_dispatch:     # lats you run it manually
 
