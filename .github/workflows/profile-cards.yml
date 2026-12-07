@@ -1,4 +1,5 @@
 name: Github-Profile-Summary-Card
+
 on:
   schedule:
     - cron: "0 0 * * *"   # runs every day
@@ -7,7 +8,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    name: generate-github-rofile-summary-cards
+    name: generate-github-profile-summary-cards
     steps:
       - uses: actions/checkout@v4
       - uses: vn7n24fzkq/github-profile-summary-cards@release
