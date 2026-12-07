@@ -72,5 +72,10 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sakshishah1710&show_icons=true&theme=tokyonight" />
+  <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" width="48%" />
+  <img src="profile-summary-card-output/tokyonight/3-stats.svg" width="48" />
+</p>
+<p align="center">
+  <img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48" />
+  <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" />
 </p>
