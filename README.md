@@ -64,7 +64,7 @@
 
 💼 **Open to:** AWS DevOps, Cloud Engineer and SRE roles, remote and freelance
 
-- 🔗 [LinkedIn](https://www.linkedin.com/in/https://www.linkedin.com/in/sakshi-shah-7815b31a4/
+- 🔗 [LinkedIn](https://www.linkedin.com/in/sakshi-shah-7815b31a4/)
 - 📧 shahsakshi1702@gmail.com
 
 ---
@@ -73,9 +73,9 @@
 
 <p align="center">
   <img src="profile-summary-card-output/tokyonight/0-profile-details.svg" width="48%" />
-  <img src="profile-summary-card-output/tokyonight/3-stats.svg" width="48" />
+  <img src="profile-summary-card-output/tokyonight/3-stats.svg" width="48%" />
 </p>
 <p align="center">
-  <img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48" />
+  <img src="profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="48%" />
   <img src="profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="48%" />
 </p>
